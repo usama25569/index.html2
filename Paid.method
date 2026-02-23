@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Private Video</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #f4f4f4;
+            padding-top: 100px;
+        }
+        #videoContent {
+            display: none;
+        }
+        input {
+            padding: 10px;
+            font-size: 16px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Enter Password to Watch Video</h2>
+    <input type="password" id="passwordInput" placeholder="Enter Password">
+    <button onclick="checkPassword()">Submit</button>
+
+    <div id="videoContent">
+        <h3>Your Private Video</h3>
+        <video width="600" controls>
+            <source src="https://drive.google.com/file/d/1jkqHKccYQyJ8ecEDbe9n_tS6BG-vIXeS/view?usp=drivesdk" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <script>
+        function checkPassword() {
+            var password = document.getElementById("passwordInput").value;
+            if (password === "Rajput2028") {
+                document.getElementById("videoContent").style.display = "block";
+            } else {
+                alert("Wrong Password!");
+            }
+        }
+    </script>
+
+</body>
+</html>
